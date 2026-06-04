@@ -2,6 +2,7 @@ export default {
   published: [
     'cssnr/actionlint-action',
     'cssnr/actions-up-action',
+    'cssnr/ai-issue-action',
     'cssnr/algolia-crawler-action',
     'cssnr/check-build-action',
     'cssnr/cloudflare-purge-cache-action',
